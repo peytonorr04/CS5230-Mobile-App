@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "AV Monitor",
+    "slug": "av-monitor",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F4F2EC",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true
+        },
+        "NSLocalNetworkUsageDescription": "Connects to the ROS 2 rosbridge server on your local network."
+      }
+    },
+    "android": {
+      "package": "edu.cs5230.avmonitor"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
